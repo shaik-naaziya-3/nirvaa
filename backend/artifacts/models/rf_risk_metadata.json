@@ -1,0 +1,103 @@
+{
+  "model_version": "rf_nirvaa_v1_20261214",
+  "algorithm": "RandomForestClassifier",
+  "trained_at": "2026-12-14T16:05:26.558545+00:00",
+  "dataset_type": "synthetic_mobility_safety_scenarios",
+  "evaluation_disclaimer": "Metrics are computed on a held-out split of reproducible synthetic safety scenarios (random_state=42) and do not represent proven real-world field effectiveness.",
+  "n_total_samples": 3600,
+  "n_train_samples": 2700,
+  "n_test_samples": 900,
+  "feature_names": [
+    "route_deviation_m",
+    "stop_duration_s",
+    "missed_checkins_count",
+    "duration_deviation_ratio",
+    "speed_mps",
+    "speed_delta_mps",
+    "heading_change_deg",
+    "gps_accuracy_m",
+    "gps_available",
+    "signal_loss_duration_s",
+    "journey_stage_code",
+    "confirmation_pending",
+    "confirmation_overdue"
+  ],
+  "class_labels": {
+    "0": "SAFE",
+    "1": "MODERATE_RISK",
+    "2": "HIGH_RISK"
+  },
+  "metrics": {
+    "accuracy": 0.9556,
+    "precision_macro": 0.9556,
+    "recall_macro": 0.9564,
+    "f1_macro": 0.9557,
+    "high_risk_false_positive_rate": 0.0165,
+    "high_risk_false_negative_rate": 0.0203,
+    "confusion_matrix": [
+      [
+        286,
+        7,
+        0
+      ],
+      [
+        17,
+        285,
+        10
+      ],
+      [
+        0,
+        6,
+        289
+      ]
+    ],
+    "classification_report": {
+      "SAFE": {
+        "precision": 0.9438943894389439,
+        "recall": 0.9761092150170648,
+        "f1-score": 0.959731543624161,
+        "support": 293.0
+      },
+      "MODERATE_RISK": {
+        "precision": 0.9563758389261745,
+        "recall": 0.9134615384615384,
+        "f1-score": 0.9344262295081968,
+        "support": 312.0
+      },
+      "HIGH_RISK": {
+        "precision": 0.9665551839464883,
+        "recall": 0.9796610169491525,
+        "f1-score": 0.9730639730639731,
+        "support": 295.0
+      },
+      "accuracy": 0.9555555555555556,
+      "macro avg": {
+        "precision": 0.9556084707705356,
+        "recall": 0.9564105901425853,
+        "f1-score": 0.9557405820654435,
+        "support": 900.0
+      },
+      "weighted avg": {
+        "precision": 0.9556489967942123,
+        "recall": 0.9555555555555556,
+        "f1-score": 0.9553291088247875,
+        "support": 900.0
+      }
+    }
+  },
+  "feature_importances": {
+    "route_deviation_m": 0.2316,
+    "speed_delta_mps": 0.1467,
+    "duration_deviation_ratio": 0.145,
+    "heading_change_deg": 0.1435,
+    "confirmation_overdue": 0.0744,
+    "missed_checkins_count": 0.0673,
+    "stop_duration_s": 0.0577,
+    "confirmation_pending": 0.0505,
+    "signal_loss_duration_s": 0.0303,
+    "gps_accuracy_m": 0.0228,
+    "speed_mps": 0.0199,
+    "gps_available": 0.0055,
+    "journey_stage_code": 0.0049
+  }
+}
